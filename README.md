@@ -43,7 +43,7 @@ Building practical web apps, custom management tools, and hardware-connected sys
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=abdelrhman-ehab-samy&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=ffbb00&icon_color=ffbb00&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&bg_color=0d1117&title_color=ffbb00&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdelrhman-ehab-samy&layout=compact&theme=tokyonight&bg_color=0d1117&title_color=ffbb00&hide_border=true" height="165" />
 </div>
 
 ---
